@@ -19,7 +19,7 @@ Three (theoretical) Z depth layers are considered when calculating the lighting:
 
 The entry point to the lighting calculation code is the `create_lighting_buffer` function in `render_c_module.c`. This function stores lighting values for the given position, size, lights, and map in the global `LightingBuffer` data structure:
 
-```
+```c
 typedef struct
 {
     int current_frame;
